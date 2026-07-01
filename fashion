@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dressy — Fashion Dresses</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">DRESSY</a>
+      <nav class="nav">
+        <a href="#">New</a>
+        <a href="#">Dresses</a>
+        <a href="#">Collections</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" aria-label="Search">🔍</button>
+        <button class="icon-btn" aria-label="Cart">🛒 <span class="cart-count">2</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Spring / Summer 2026</p>
+          <h1>Effortless Dresses — Designed for you</h1>
+          <p class="lead">Timeless silhouettes, premium fabric, and sustainable tailoring. Shop the new collection now.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#">Shop Dresses</a>
+            <a class="btn btn-outline" href="#">Browse Collection</a>
+          </div>
+          <ul class="benefits">
+            <li>Free shipping over $75</li>
+            <li>30-day returns</li>
+            <li>Ethically made</li>
+          </ul>
+        </div>
+        <div class="hero-image">
+          <img src="https://via.placeholder.com/600x800?text=Dress+Hero" alt="Model wearing a dress">
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured products -->
+    <section class="products container">
+      <h2 class="section-title">Featured Dresses</h2>
+      <div class="product-grid">
+        <!-- Product card (repeat) -->
+        <article class="product-card">
+          <img src="https://via.placeholder.com/400x500?text=Dress+1" alt="Floral summer dress">
+          <div class="product-info">
+            <h3 class="product-title">Floral Summer Dress</h3>
+            <p class="product-price">$89</p>
+            <div class="product-actions">
+              <button class="btn btn-sm">Add to cart</button>
+              <a class="link" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://via.placeholder.com/400x500?text=Dress+2" alt="Slip midi dress">
+          <div class="product-info">
+            <h3 class="product-title">Slip Midi Dress</h3>
+            <p class="product-price">$129</p>
+            <div class="product-actions">
+              <button class="btn btn-sm">Add to cart</button>
+              <a class="link" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://via.placeholder.com/400x500?text=Dress+3" alt="Evening gown">
+          <div class="product-info">
+            <h3 class="product-title">Silk Evening Gown</h3>
+            <p class="product-price">$249</p>
+            <div class="product-actions">
+              <button class="btn btn-sm">Add to cart</button>
+              <a class="link" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://via.placeholder.com/400x500?text=Dress+4" alt="Shirt dress">
+          <div class="product-info">
+            <h3 class="product-title">Casual Shirt Dress</h3>
+            <p class="product-price">$79</p>
+            <div class="product-actions">
+              <button class="btn btn-sm">Add to cart</button>
+              <a class="link" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://via.placeholder.com/400x500?text=Dress+5" alt="Maxi dress">
+          <div class="product-info">
+            <h3 class="product-title">Boho Maxi Dress</h3>
+            <p class="product-price">$99</p>
+            <div class="product-actions">
+              <button class="btn btn-sm">Add to cart</button>
+              <a class="link" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://via.placeholder.com/400x500?text=Dress+6" alt="Wrap dress">
+          <div class="product-info">
+            <h3 class="product-title">Wrap Midi Dress</h3>
+            <p class="product-price">$109</p>
+            <div class="product-actions">
+              <button class="btn btn-sm">Add to cart</button>
+              <a class="link" href="#">View</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>DRESSY</h4>
+        <p>Minimal, modern dresses — made responsibly.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Customer Care</h5>
+        <ul>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Sizing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> Dressy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
